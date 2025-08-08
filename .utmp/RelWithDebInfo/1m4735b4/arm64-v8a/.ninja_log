@@ -1,0 +1,12 @@
+# ninja log v5
+311	3264	7762852253142048	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	58345c5f2f5f5fd4
+3267	8033	7762852299252828	D:/Unity/Cube Runner Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1m4735b4/obj/arm64-v8a/libswappywrapper.so	adafb8369f4a743a
+219	11025	7762852330456566	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	11697622355b48d7
+154	11607	7762852335050345	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	af8e45d7ac9083b2
+288	12311	7762852339277745	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	314d0b8da998e3b1
+78	12623	7762852340395800	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	41af75312bffdf36
+59	12927	7762852345161101	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	313c5a2fdf228e4d
+245	13678	7762852352770421	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5933bac6423f9fdf
+107	13833	7762852358371274	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	74bb8ac284489d25
+2	15281	7762852366036825	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	8411d2057bc81071
+15282	16807	7762852386657978	D:/Unity/Cube Runner Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1m4735b4/obj/arm64-v8a/libgame.so	d1e776780eb999cc
